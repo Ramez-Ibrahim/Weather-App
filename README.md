@@ -12,15 +12,15 @@ This is a simple weather dashboard application that allows users to check the cu
 
 1. **Clone the Repository:**
    ```bash
-   git clone <https://github.com/Ramez08/Weather-App.git>
-   cd weather-app
+   git clone https://github.com/Ramez-Ibrahim/Weather-App.git
+   cd Weather-App
    ```
 
 2. **Get API Key:**
-   Obtain an API key from [OpenWeatherMap](https://openweathermap.org/) and replace `API_KEY` in `script.js` with your key.
+   Obtain an API key from [OpenWeatherMap](https://openweathermap.org/) and replace `API_KEY` in `script.js` with your key locally. Anyone who can load the app can see the key in the browser source.
 
 3. **Run the App:**
-   Open `index.html` in your web browser to start using the Weather App.
+   Run `python3 -m http.server 8000` from the repository root and open http://localhost:8000. Enter a city to search, or click **Use Current Location** and allow location access when prompted.
 
 ## Technologies Used
 
